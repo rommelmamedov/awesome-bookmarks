@@ -87,6 +87,7 @@ A list of awesome and useful websites that should be in your bookmarks. 👾🤖
 - [Unsplash | Photo Placeholder](https://unsplash.it/)
 - [LoremPixel | Photo Placeholder](http://lorempixel.com/)
 - [Photopea | Online Photoshop](https://www.photopea.com/)
+- [LobbyClip | Two-photo layouts and duo videos](https://www.lobbyclip.com/) — Free photo-layout previews and PNG downloads; video generation is paid with a limited trial.
 
 ### Illustration, Design Inspiration Stocks
 
